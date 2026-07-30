@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "skills": {
+    "blog-editor": {
+      "source": "/home/lopes/.codex/skills/blog-editor",
+      "sourceType": "local",
+      "computedHash": "864118988f9a964610459a1a7021a162cc6feb9c01667b3ac46551ebee06c816"
+    },
+    "blog-template": {
+      "source": "/home/lopes/.codex/skills/blog-template",
+      "sourceType": "local",
+      "computedHash": "2feef5bd1e78858d1d617904eec810f94276dd03fba22bea7e19a6592d3b7d3f"
+    }
+  }
+}
